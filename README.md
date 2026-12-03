@@ -1,6 +1,6 @@
 # API GraphQL del cine
 
-API GraphQL para gestionar películas, salas, sesiones y reservas de butacas de un cine. Usa Apollo Server, el driver oficial de MongoDB y TypeScript.
+API GraphQL para gestionar peliculas, salas, sesiones y reservas de butacas de un cine. Usa Apollo Server, el driver oficial de MongoDB y TypeScript.
 
 ## Requisitos
 
