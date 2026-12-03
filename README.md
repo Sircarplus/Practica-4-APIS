@@ -8,7 +8,7 @@ API GraphQL para gestionar peliculas, salas, sesiones y reservas de butacas de u
 - npm
 - MongoDB 6 o superior (local o con Docker)
 
-## Configuración
+## Configuracion
 
 Copia el fichero de ejemplo y ajusta los valores si hace falta:
 
@@ -16,10 +16,10 @@ Copia el fichero de ejemplo y ajusta los valores si hace falta:
 cp .env.example .env
 ```
 
-| Variable | Descripción | Valor por defecto |
+| Variable | Descripcion | Valor por defecto |
 |---|---|---|
 | `PORT` | Puerto del servidor | `4000` |
-| `MONGODB_URI` | Cadena de conexión, incluyendo el nombre de la base de datos | `mongodb://localhost:27017/cine` |
+| `MONGODB_URI` | Cadena de conexion, incluyendo el nombre de la base de datos | `mongodb://localhost:27017/cine` |
 
 El fichero `.env` no se sube al repositorio.
 
@@ -33,7 +33,7 @@ docker compose up -d
 
 O con una instalación local de MongoDB escuchando en `localhost:27017`.
 
-## Instalación y arranque
+## Instalacion y arranque
 
 ```bash
 npm install
@@ -49,7 +49,7 @@ npm run build
 npm start
 ```
 
-## Ejemplo rápido
+## Ejemplo rapido
 
 ```graphql
 mutation {
@@ -80,13 +80,13 @@ mutation {
 }
 ```
 
-## Códigos de error
+## Codigos de error
 
-| Código | Cuándo |
+| Codigo |
 |---|---|
-| `BAD_USER_INPUT` | Datos inválidos o id mal formado |
+| `BAD_USER_INPUT` | Datos invalidos o id mal formado |
 | `NOT_FOUND` | El recurso no existe |
-| `CONFLICT` | Duplicado, solapamiento, butaca ocupada, límite o estado no válido |
+| `CONFLICT` | Duplicado, solapamiento, butaca ocupada, limite o estado no valido |
 | `INTERNAL_SERVER_ERROR` | Error inesperado |
 
 ## Estructura
